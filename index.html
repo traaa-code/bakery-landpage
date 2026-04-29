@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bacasime+Antique&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+    rel="stylesheet" />
+  <title>Lail's Bake</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "brand-red": "#FF0000",
+            "brand-red-dark": "#a9202c",
+            krem: "#F4F3F0",
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', "sans-serif"],
+            serif: ['"Bacasime Antique"', "serif"],
+          },
+          keyframes: {
+            mutermuter: {
+              "0%": { transform: "rotate(0deg)" },
+              "100%": { transform: "rotate(360deg)" },
+            },
+          },
+          animation: {
+            muter: "mutermuter 20s linear infinite",
+          },
+        },
+      },
+    };
+  </script>
+
+  <style type="text/tailwindcss">
+    @layer base {
+        body {
+          @apply font-sans bg-krem flex flex-col items-center m-0;
+        }
+        h1,
+        h2 {
+          @apply font-serif m-0;
+        }
+      }
+    </style>
+</head>
+
+<body>
+  <!-- Sticky Navbar -->
+  <div class="top-0 w-full fixed max-w-[768px] py-2 px-4 z-10">
+    <nav class="rounded-full bg-white py-2 px-4 flex items-center gap-5 justify-between">
+      <img src="/assets/icons/logo.svg" alt="logo" class="mr-auto w-[60px]" />
+      <div class="flex gap-3">
+        <div class="flex items-center gap-1">
+          <img src="/assets/icons/icon-whatsapp.svg" alt="" />
+          <a href="https://wa.me/+628123456789" target="_blank"
+            class="no-underline text-black hover:underline">08123456789</a>
+        </div>
+        <button
+          class="hidden sm:inline-block py-3 px-6 rounded-full font-bold border border-merah-brand text-merah-brand bg-transparant cursor-pointer transition-all duration-300 hover:bg-merah-brand hover:text-white">
+          Order Now
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main class="w-full max-w-[768px] p-4">
+    <!-- Hero section -->
+    <section
+      class="mt-[120px] flex flex-col-reverse sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div class="flex flex-col items-center sm:items-start gap-5">
+        <h1 class="text-[48px] leading-[48px] text-brand-red max-w-[377px]">
+          Bakery Catering, Made Fresh for Every Occasion
+        </h1>
+        <p class="text-base max-w-[306px]">
+          Delicious baked goods tailored for your office or home events.
+        </p>
+        <button
+          class="py-3 px-6 rounded-full font-bold bg-brand-red text-white border-none cursor-pointer transition-all duration-300 hover:bg-brand-red-dark">
+          Order Now
+        </button>
+      </div>
+
+      <div class="flex justify-end relative">
+        <img src="/assets/icons/rolling-logo.png" alt="Rolling Logo"
+          class="w-[153px] absolute bottom-[15px] -left-[70px] sm:-left-[17px] animate-muter" />
+        <img src="/assets/images/hero-img.png" alt="Hero 
+                image" class="max-w-[300px]" />
+      </div>
+    </section>
+    <section class="flex flex-col mt-[35px] text-center sm:items-stretch">
+      <h1 class="text-[48px] text-brand-red">Choose your favourite</h1>
+      <div class="flex flex-col sm:flex-row justify-between gap-4 mt-[10px] items-center sm:items-stretch">
+        <div class="flex flex-col w-[200px] relative pb-8 text-start">
+          <img src="assets/images/image 2.png" alt="" class="w-[200px]">
+          <h2 class="text-2xl text-brand-red font-medium mt-[15px]">Breakfast Delight</h2>
+          <p class="text-base leading-5 mt-[15px]">Perfect for morning meetings or family brunches.</p>
+          <a href="" class="text-base text-brand-red font-semibold mt-4">See all menu</a>
+        </div>
+        <div class="flex flex-col w-[200px] relative pb-8 text-start">
+          <img src="assets/images/image (6).png" alt="" class="w-[200px]">
+          <h2 class="text-2xl text-brand-red font-medium mt-[15px]">Lunch Boxes</h2>
+          <p class="text-base leading-5 mt-[15px]">Ideal for office lunches or casual gatherings.</p>
+          <a href="" class="text-base text-brand-red font-semibold mt-4">See all menu</a>
+        </div>
+        <div class="flex flex-col w-[200px] relative pb-8 text-start">
+          <img src="assets/images/image (7).png" alt="" class="w-[200px]">
+          <h2 class="text-2xl text-brand-red font-medium mt-[15px]">Special Event</h2>
+          <p class="text-base leading-5 mt-[15px]">Designed for birthdays, weddings, or corporate events.</p>
+          <a href="" class="text-base text-brand-red font-normal mt-4">See all menu</a>
+        </div>
+      </div>
+    </section>
+    <section>
+      <form action="" class="flex flex-col items-center sm:items-stretch text-center sm:text-left">
+        <h1 class="text-[48px] text-brand-red"></h1>
+        <div class="mt-[30px] flex flex-col sm:flex-row justify-between gap-5">
+          <div class="flex flex-col gap-2.5">
+            <label for="">Nama Lengkap</label>
+            <input type="text" placeholder="masukin nama panjang kamu..." required
+              class="text-base p-3 border-none rounded-lg w-full sm:w-[354px]">
+          </div>
+          <div class="flex flex-col gap-2.5">
+            <label for="">Nomor Handphone</label>
+            <input type="text" placeholder="masukin nomor hp kamu..." min="08000000000" required
+              class="text-base p-3 rounded-lg border-none w-full sm:w-[354px]">
+          </div>
+        </div>
+        <div class="mt-[30]">
+          <div class="flex flex-col gap-2.5">
+            <label for="">Alamat Lengkap</label>
+            <textarea name="alamat" id="" placeholder="tulis alamat lengkapmu disini..." required
+              class="text-base p-3 rounded-lg border-none font-sans w-full sm:max-w-[735px] h-[147px] max-h-[147px]"></textarea>
+          </div>
+        </div>
+        <div class="mt-[30px] flex flex-col sm:flex-row justify-between gap-5">
+          <div class="flex flex-col gap-2.5">
+            <label for="">pilih menu untuk</label>
+            <select name="menu" required id="" class="text-base p-3 border-none rounded-lg w-full sm:2-[354px]">
+              <option value="select" disabled selected>select an option</option>
+              <option value="breakfast">Breakfast Deslight</option>
+              <option value="lunch">Lunch Boxes</option>
+              <option value="events">Special Events</option>
+            </select>
+          </div>
+        </div>
+        <div class="justify-end mt-5">
+          <button class="py-3 px-6 rounded-full font-bold bg-brand-red text-white border-none cursor-pointer transition-all duration-300 hover:bg-brand-red-dark" type="submit">Order</button>
+        </div>
+      </form>
+    </section>
+    <footer class="bg-white mt-[70px] rounded-[18px] min-h-[283px] p-5 flex flex-col sm:flex-row justify-between gap-8 relative">
+      <div class="flex flex-col">
+        <img src="assets/icons/logo-bawah.png" alt="" class="w-[140px]">
+        <p class="text-[#797979] mt-4 text-sm sm:absolute sm:bottom-[23px] sm:left-5 sm:mt-0">© 2025 Bakery Catering. All rights reserved.</p>
+      </div>
+      <div class="flex flex-col w-full gap-5 sm:w-[322px]">
+        <p class="flex flex-col text-brand-red text-sm leading-[21px] tracking-[0.2em]">
+          DAPUR
+          <span class="text-black text-base leading-6 tracking-normal">Jl. Roti Segar No. 10, Cluster Bougenville, Harvest City, Bekasi</span>
+        </p>
+        <p class="flex flex-col text-brand-red text-sm leading-[21px] tracking-[0.2em]">
+          WHATSAPP
+          <span class="text-black text-base leading-6 tracking-normal">08123456789</span>
+        </p>
+        <p class="flex flex-col text-brand-red text-sm leading-[21px] tracking-[0.2em]">
+          EMAIL
+          <span class="text-black text-base leading-6 tracking-normal">order@lailsbake.com</span>
+        </p>
+      </div>
+    </footer>
+  </main>
+</body>
+
+</html>
